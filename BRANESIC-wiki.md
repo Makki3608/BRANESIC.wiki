@@ -5,6 +5,11 @@ lorem ipsum
 ## Basics
 
 - The file extension is ".brans". This has no consequence, I just think that's neat.
+- The language is case-insensitive.
+- All whitspaces are ignored.
+  -Meaning FOOBAR, FoOBaR, F     o        obar, all get read as "foobar".
+- Lines are separated by line breaks. No need for semicolons.
+- "#" and all following characters in a line are ignored. Use this for comments.
 - Start the program by defining Parameters. ( see below )
 - Then initialise your Variables. ( see below )
 - Now, you can execute Actions ( see below )
@@ -41,12 +46,11 @@ The code that gets added at the start. Usefull for common early-exitting. ( See 
 - Arguments can be either intigers, variable names or [","-Commands](https://github.com/skirlez/void-stranger-endless-void/wiki/Branefuck#the--command)
 - ","-Commands in arguments NEED TO BE written with upside-down commas. ( `` `g:player_y` `` )
 - The destination must be either a variable or "VOID".
-  - The language is case-insensitive, so you don't have to write void in ALL CAPS. I just you should.
+  - The language is case-insensitive, so you don't have to write void in ALL CAPS. I just think it looks cool.
 
 ### "#" Actions
 
 
-##
 
 ### Functions
 
