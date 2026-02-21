@@ -112,6 +112,24 @@ The code that gets added at the start. Usefull for common early-exitting. ( See 
 
 ## Round Brackets 
 
+- Round brackets let you feed the output of an action into another action, without the need for an intermediary variable.
+- They do this by actually creating an intermediary variable.
+  - Ex:
+
+```
+  #You can write:
+  (`g:level_time` / 60), #show# -> VOID
+  
+  #And it becomes:
+  `g:level_time` / 60 -> RESERVE0
+  RESERVE0, #show# -> VOID
+```
+- You can nest them however much you like, just rememeber to set `<r=>` !
+  - Ex: `((3-((x^y)%2))+(0, 13, p, !foobar!))` is okay. You just need to make sure r is at least 5.
+  
+
+
 ## Logic
 
+Comming soon (tm)
 
