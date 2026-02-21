@@ -22,6 +22,10 @@ lorem ipsum
   - You always return to the first cell of Workspace after finishing an action.
   - The first cell of Workspace is a Sacred Place. 
 
+### The cost of Plus
+
+<p>So, as you might know, Branefuck has #commands# for multplying, dividing and modulo-iing 2 numbers, meaning ou can do those things at O(1) speed. Arbitrary addition or subtraction however, has to be done using something like `[->+<]`. This means adding and subtracting is O(n). This wouldn't be a problem, if it wasn't for the fact that Add statues have an ( i think ) 10.000 instruction limit. This is why when making the functions and symbols I tried to avoid add/sub-ing. This means that all of the symbols that compare 2 numbers can't take in values less than 1. Cus of the way I made those. Also you should be mindfull when adding/subtracting.</p>
+
 ## Parameters
 
 `<_=x>`, where _ is a the sign of the Parameter and x the desired value.
@@ -105,8 +109,6 @@ The code that gets added at the start. Usefull for common early-exitting. ( See 
 | &&     | `a && b -> c`   | [Returns 1 if both a and b are non-zero](https://youtu.be/pLJ85XExZtQ?si=FediAJaCxfFL_NYH)| |
 | &#124;&#124;     | `a `&#124;&#124;` b -> c` | [Returns 1 if either a or b or both are non-zero](https://en.wikipedia.org/wiki/O.A.R.) | |
 | ^      | `a ^ b -> c`    | [a to the power of b](https://en.wikipedia.org/wiki/POW-R) | |
-
-
 
 ## Round Brackets 
 
