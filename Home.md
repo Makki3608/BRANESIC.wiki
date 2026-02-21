@@ -1,3 +1,0 @@
-# THERES NO WIKI YET
-
-### GOOD LUCK o7
