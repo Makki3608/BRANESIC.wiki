@@ -1,7 +1,5 @@
 # BRANESIC
 
-lorem ipsum
-
 ## Basics
 
 - The file extension is ".brans". This has no consequence, I just think that's neat.
