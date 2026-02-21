@@ -28,7 +28,29 @@ The code that gets added at the start. Usefull for common early-exitting. ( See 
 
 ## Variables
 
+`var {name} = {initialisation}`
+
+- Initialisation defines its initial value. It can either be an intiger or a [","-Command](https://github.com/skirlez/void-stranger-endless-void/wiki/Branefuck#the--command)
+- ","-Commands in Initialisations CAN be written with upside-down commas. ( "`" )
+- Stores a single 64-bit signed intiger.
+- Can be later overwritten by an action.
+
 ## Actions
+
+`{arg_a}, ... {arg_z}, !function! -> {destination}` ( Notice the "," after the last argument )
+- Arguments can be either intigers, variable names or [","-Commands](https://github.com/skirlez/void-stranger-endless-void/wiki/Branefuck#the--command)
+- ","-Commands in arguments NEED TO BE written with upside-down commas. ( `` `g:player_y` `` )
+- The destination must be either a variable or "VOID".
+  - The language is case-insensitive, so you don't have to write void in ALL CAPS. I just you should.
+
+### "#" Actions
+
+
+##
+
+### Functions
+
+### Symbol Actions 
 
 ## Round Brackets 
 
