@@ -72,7 +72,7 @@ The code that gets added at the start. Usefull for common early-exitting. ( See 
   - Ex: `x, 5, !foobar! -> y`
 - Currently there aren't many. You can find a list of them in bnf_dictionary.py. 
 
-| Function | Syntax | Explanation |
+| Function | Syntax | Description |
 | ------ | ----- | ------ |
 | !rgb! | `r, g, b, !rgb! -> dec` | Converts rgb values to long/decimal color, the format used by Endless Void. |
 | !reset_palette! | `!reset_palette! -> VOID` | Sets the palette to gray. |
@@ -85,7 +85,28 @@ The code that gets added at the start. Usefull for common early-exitting. ( See 
   - Ex: Instead of `64, 8, #div# -> foo`, you can write `64 / 8 -> foo`
 - They all take exactly 2 arguments ( Except for `not`, you can write `not x -> x`)
 - These actually convert to !functions!
-- Find a full list of them in bnf_dictionary.py. I belive most of them are self-explanitory ( +, &&, ^, etc ). Here are those that aren't
+
+| Symbol | Syntax          | Description | Note   |
+| :-----:|:------          | :---------- | :----- |
+| +      | `a + b -> c`    | [Plus](https://en.wikipedia.org/wiki/Plus_(German_supermarket)) | |
+| -      | `a + b -> c`    | [Minus](https://en.wikipedia.org/w/index.php?title=Talk:Minus&action=edit&redlink=1) | |
+| /      | `a / b -> c`    | [Division Without Remainder](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fworksheets4free.com%2Ffree-2-digit-division-worksheet-no-remainder%2F&ved=0CBYQjRxqFwoTCLC6k8q16pIDFQAAAAAdAAAAABAH&opi=89978449) | b can't be 0 |
+| *      | `a * b -> c`    | [Multiplication](https://en.wikipedia.org/wiki/Multiplication) | |
+| %      | `a % b -> c`    | [Modulus](https://en.wikipedia.org/wiki/Modulus_(gastropod)) | b can't be 0 |
+| ==     | `a == b -> c`   | [Is equal ?](https://en.wikipedia.org/wiki/Equality_(mathematics)) | Can't handle values <1. See "Cost of Plus" |
+| !=     | `a != b -> c`   | [Is not equal ?](https://en.wikipedia.org/wiki/Inequality_(mathematics)) | ... |
+| <      | `a < b`         | [Is a less than b ?](https://www.google.com/search?q=find+it+yourself)| ... |
+| >      | `a > b`         | [Is b less than a ?](https://www.google.com/search?q=find+it+yourself)| ... |
+| <=     | `a <= b`        | [Is a less than or equal to b ?](https://www.google.com/search?q=find+it+yourself)| ... |
+| >=     | `a >= b -> c`   | [Is a greater than or equal to b ?](https://www.google.com/search?q=find+it+yourself) | Can't handle values <1. See "Cost of Plus" | 
+| ?z     | `a ?z b -> c`   | [Returns 1 if either is 0. Returns 2 if both. Returns 0 of none are 0.](https://www.google.com/search?q=you+wont) | |
+| not    | `not a -> c`    | [Returns 1 if a is 0. Otherwise returns 0](https://en.wikipedia.org/wiki/Knot_(disambiguation)) | |
+| nand   | `a nand b -> c` | [Returns 1 unless both a and b are non-zero](https://www.google.com/search?q=sand) | |
+| &&     | `a && b -> c`   | [Returns 1 if both a and b are non-zero](https://youtu.be/pLJ85XExZtQ?si=FediAJaCxfFL_NYH)| |
+| &#124;&#124;     | `a `&#124;&#124;` b -> c` | [Returns 1 if either a or b or both are non-zero](https://en.wikipedia.org/wiki/O.A.R.) | |
+| ^      | `a ^ b -> c`    | [a to the power of b](https://en.wikipedia.org/wiki/POW-R) | |
+
+
 
 ## Round Brackets 
 
