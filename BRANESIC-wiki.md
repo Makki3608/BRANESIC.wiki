@@ -54,7 +54,7 @@ The code that gets added at the start. Usefull for common early-exitting. ( See 
 
 `{arg_a}, ... {arg_z}, !function! -> {destination}` ( Notice the "," after the last argument )
 - Arguments can be either intigers, variable names or [","-Commands](https://github.com/skirlez/void-stranger-endless-void/wiki/Branefuck#the--command)
-- ","-Commands in arguments NEED TO BE written with upside-down commas. ( `` `g:player_y` `` )
+- ","-Commands in arguments NEED TO BE written with upside-down commas. ( `` `g:player_y' `` ) ( ''' and '`' are both considered upside-down commas )
 - The destination must be either a variable or "VOID".
   - The language is case-insensitive, so you don't have to write void in ALL CAPS. I just think it looks cool.
 
