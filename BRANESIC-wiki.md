@@ -79,6 +79,7 @@ The code that gets added at the start. Usefull for common early-exitting. ( See 
 | !reset_palette! | `!reset_palette! -> VOID` | Sets the palette to gray. |
 | !save! | `foo, !save! -> VOID` | Writes the value of `foo` to the one and only [persistent](https://github.com/skirlez/void-stranger-endless-void/wiki/Branefuck#persistent-and-temporary-memory) slot. I'm thinking about chinging this system. |
 | !load! | `!load! -> foo` | Loads and returns the value from the one and only persistent slot. |
+| !pass! | `a, !pass! -> b` | Sets b to a |
 
 ### Symbol Actions 
 
