@@ -64,7 +64,6 @@ The code that gets added at the start. Usefull for common early-exitting. ( See 
 - Keep in mind, the order of the arguments is reversed.
   - In branefuck, 15/5 is `+5>+15#div#`. In BRANESIC it's `15, 5, #div# -> {}`
   - Ex: `4, 2, 1, #set_tile# -> VOID` ( Sets the tile at x=4, y=2 as a white tile )
-- *Currently they don't return anyhting, tho I think ill fix that today.*
 
 ### Functions
 
