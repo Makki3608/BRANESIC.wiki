@@ -129,5 +129,50 @@ The code that gets added at the start. Usefull for common early-exitting. ( See 
 
 ## Logic
 
-Comming soon (tm)
+### If
 
+`if {condition}`
+- Must be matched by an `End`.
+- Every Action between the `If` and the Next `End` only happens [if](https://en.wikipedia.org/wiki/If_(Mindless_Self_Indulgence_album)) {condition} is non-zero.
+- Accepts Round Brackets
+- Note that many conditional operators break with numbers less than 1 ( See Cost of Plus ). Please find workarrounds. 
+  - Ex ( Smites the player if they are on the top row. ):
+
+```
+<r=2>
+if ((`g:player_y`+1)==1)
+    `g:player_x`, `g:player_y`, 8, #set_tile# -> VOID
+    !boom! -> VOID 
+end
+```
+
+### Else
+`Else`
+- Needs to be matched by an `End`
+- `Else` is actually an if statement !
+- If there's an `Else`, Every `If` statement will save it's Condition to the `ELSERESERVE` variable.
+- An `Else` statement actually becomes:
+
+```
+not ELSERESRVE -> ELSERERVE
+if ELSERESERVE
+``` 
+- Isn't that cool ?
+
+### While
+
+*Comming soon ( tm )*
+
+### Elif 
+
+*Comming soon ( tm )*
+<small>(But will be self-explanitory )</small>
+
+### Exit
+
+- Just a way of saying "."
+- You should probably write a function instead.
+
+### End
+
+Explained above
